@@ -64,17 +64,4 @@ fileInput.addEventListener("change", () => {
     });
 });
 
-document.addEventListener("keydown", (event) => {
-    if (event.code !== "Space") return;
-    const tag = document.activeElement?.tagName;
-    if (tag === "BUTTON" || tag === "INPUT") return;
 
-    event.preventDefault();
-    if (!audio.src) return;
-
-    if (audio.paused) {
-        audio.play();
-    } else {
-        audio.pause();
-    }
-});
